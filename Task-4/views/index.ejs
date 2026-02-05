@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 4: Complex Form Validation and Dynamic DOM Manipulation</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <h1 class="task">Task 4: Complex Form Validation and Dynamic DOM Manipulation</h1>
+
+    <div class="container">
+        <h2>User Registration</h2>
+
+        <% if (error) { %>
+        <p class="error"><%= error %></p>
+        <% } %>
+
+        <% if (success) { %>
+        <p class="success"><%= success %></p>
+        <% } %>
+
+        <form id="registerForm" action="/register" method="POST">
+        <input type="text" name="username" placeholder="Username" required />
+
+        <input
+            type="password"
+            name="password"
+            id="password"
+            placeholder="Password"
+            required
+        />
+
+        <p id="strength"></p>
+
+        <button type="submit">Register</button>
+        </form>
+    </div>
+
+    <script src="/script.js"></script>
+</body>
+</html>
